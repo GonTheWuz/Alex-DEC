@@ -1,0 +1,36 @@
+// Ejemplo de test utilizando la librería should
+
+// Cargar la librería should
+var should = require("should");
+
+// Cargar el módulo con las funciones para testear
+var operaciones = require("../operations.js");
+
+// Test
+it("comprobar función resta", function () {
+  operaciones.resta.should.be.a.Function();
+  should.equal(operaciones.resta(7, 4), 3);
+  should.equal(operaciones.resta(1, 3), -2);
+  should.equal(operaciones.resta(1, 3), -2);
+});
+
+it("comprobar función multiplicación", function () {
+  operaciones.multiplicacion.should.be.a.Function();
+  should.equal(operaciones.multiplicacion(12, 3), 36);
+  should.equal(operaciones.multiplicacion(9, -3), -27);
+  should.equal(operaciones.multiplicacion(15, 5), 75);
+});
+
+it("comprobar función suma", function () {
+  operaciones.multiplicacion.should.be.a.Function();
+  should.equal(operaciones.suma(12, 3), 15);
+  should.equal(operaciones.suma(9, -3), 6);
+  should.equal(operaciones.suma(15, 5), 20);
+});
+
+it("comprobar función division", function () {
+  operaciones.multiplicacion.should.be.a.Function();
+  should.equal(operaciones.division(12, 3), 4);
+  should.equal(operaciones.division(9, 3), 3);
+  should.equal(operaciones.division(15, 5), 3);
+});
